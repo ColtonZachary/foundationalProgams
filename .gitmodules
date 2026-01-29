@@ -7,3 +7,9 @@
 [submodule "czachary-lesson2-se3103"]
 	path = czachary-lesson2-se3103
 	url = https://github.com/ColtonZachary/czachary-lesson2-se3103.git
+[submodule "czachary-csmc3621"]
+	path = czachary-csmc3621
+	url = https://github.com/ColtonZachary/czachary-csmc3621.git
+[submodule "czachary-cmsc3613"]
+	path = czachary-cmsc3613
+	url = https://github.com/ColtonZachary/czachary-cmsc3613.git
