@@ -1,0 +1,9 @@
+[submodule "czachary_program_24-25"]
+	path = czachary_program_24-25
+	url = https://github.com/ColtonZachary/czachary_program_24-25.git
+[submodule "czachary-lesson1-se3103"]
+	path = czachary-lesson1-se3103
+	url = https://github.com/ColtonZachary/czachary-lesson1-se3103.git
+[submodule "czachary-lesson2-se3103"]
+	path = czachary-lesson2-se3103
+	url = https://github.com/ColtonZachary/czachary-lesson2-se3103.git
